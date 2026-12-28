@@ -1,0 +1,16 @@
+{
+  "name": "T’choupi & Petit Ours Brun — Sans musique",
+  "short_name": "T’choupi & POB",
+  "description": "Dessins animés T’choupi et Petit Ours Brun en français, voix uniquement (sans musique).",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1413",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
